@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IRL - Meet People In Real Life</title>
+  <meta name="description" content="Stop scrolling. Start connecting. IRL helps you discover and meet up with friends nearby.">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 100%);
+      color: #fff;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 100px 24px 80px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .logo {
+      font-size: 72px;
+      font-weight: 800;
+      background: linear-gradient(135deg, #1da9ee 0%, #a855f7 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 16px;
+    }
+    .tagline {
+      font-size: 28px;
+      font-weight: 600;
+      margin-bottom: 24px;
+      color: #fff;
+    }
+    .subtitle {
+      font-size: 18px;
+      color: #888;
+      max-width: 500px;
+      margin: 0 auto 40px;
+      line-height: 1.6;
+    }
+    .app-store-btn {
+      display: inline-block;
+      background: #fff;
+      color: #000;
+      padding: 16px 32px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .app-store-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 40px rgba(29, 169, 238, 0.3);
+    }
+    .app-store-btn svg {
+      vertical-align: middle;
+      margin-right: 8px;
+    }
+
+    /* Features Section */
+    .features {
+      padding: 60px 24px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .feature-card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      padding: 32px;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .feature-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(29, 169, 238, 0.4);
+    }
+    .feature-icon {
+      font-size: 40px;
+      margin-bottom: 16px;
+    }
+    .feature-title {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .feature-desc {
+      color: #888;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    /* How It Works */
+    .how-it-works {
+      padding: 80px 24px;
+      text-align: center;
+    }
+    .section-title {
+      font-size: 36px;
+      font-weight: 700;
+      margin-bottom: 60px;
+    }
+    .steps {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .step {
+      flex: 1;
+      min-width: 200px;
+      max-width: 250px;
+    }
+    .step-number {
+      width: 60px;
+      height: 60px;
+      background: linear-gradient(135deg, #1da9ee 0%, #a855f7 100%);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      font-weight: 700;
+      margin: 0 auto 20px;
+    }
+    .step-title {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    .step-desc {
+      color: #888;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    /* CTA Section */
+    .cta {
+      text-align: center;
+      padding: 80px 24px;
+      background: rgba(29, 169, 238, 0.05);
+    }
+    .cta-title {
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .cta-subtitle {
+      color: #888;
+      font-size: 18px;
+      margin-bottom: 32px;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      padding: 40px 24px;
+      color: #555;
+      font-size: 14px;
+    }
+    .footer-links {
+      margin-bottom: 16px;
+    }
+    .footer-links a {
+      color: #888;
+      text-decoration: none;
+      margin: 0 16px;
+    }
+    .footer-links a:hover {
+      color: #1da9ee;
+    }
+
+    @media (max-width: 600px) {
+      .logo { font-size: 56px; }
+      .tagline { font-size: 22px; }
+      .section-title { font-size: 28px; }
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <div class="logo">IRL</div>
+    <h1 class="tagline">Meet People. In Person.</h1>
+    <p class="subtitle">Stop scrolling. Start connecting. IRL helps you discover and meet up with friends nearby. Because the best moments happen face to face.</p>
+    <a href="https://apps.apple.com/app/irl" class="app-store-btn">
+      <svg width="20" height="24" viewBox="0 0 20 24" fill="currentColor">
+        <path d="M15.5 1.5c1.1 1.3 1.9 3.1 1.7 4.9-1.6.1-3.5-1-4.6-2.2-1-1.2-1.9-3-1.6-4.8 1.7-.1 3.4 1 4.5 2.1zM17.2 8.4c-1.9-1-3.5-.1-4.5-.1-1.1 0-2.8-1-4.5-1-2.3 0-4.4 1.3-5.6 3.4-2.4 4.1-.6 10.2 1.7 13.5 1.1 1.6 2.5 3.4 4.3 3.3 1.7-.1 2.3-1.1 4.4-1.1 2 0 2.6 1.1 4.4 1 1.8 0 3-1.6 4.1-3.2.9-1.3 1.3-2.6 1.3-2.7-1.8-.7-3.2-3.4-3.2-6 0-2.5 1.5-4.6 3.6-5.3-1.4-2-3.5-2.1-4-2.2z"/>
+      </svg>
+      Download on the App Store
+    </a>
+  </section>
+
+  <section class="features">
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">📍</div>
+        <h3 class="feature-title">See Who's Nearby</h3>
+        <p class="feature-desc">Discover friends and new people around you in real-time. No endless swiping—just real people, actually close by.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🤝</div>
+        <h3 class="feature-title">Meet Up Instantly</h3>
+        <p class="feature-desc">Spot someone nearby? Send them an IRL request. When you both confirm you're together, capture the moment.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔥</div>
+        <h3 class="feature-title">Build Streaks</h3>
+        <p class="feature-desc">Every meetup strengthens your connection. Watch your friendships grow through shared experiences.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">✅</div>
+        <h3 class="feature-title">No Fake Connections</h3>
+        <p class="feature-desc">Bluetooth verification confirms you're actually together. No catfishing, no pretending.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🚫</div>
+        <h3 class="feature-title">No Ads. Ever.</h3>
+        <p class="feature-desc">IRL is completely free. We don't sell your data or show you ads. Real connections, not monetization.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📸</div>
+        <h3 class="feature-title">Capture Moments</h3>
+        <p class="feature-desc">When you meet up, both of you snap a photo. Your feed becomes a timeline of real memories.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="how-it-works">
+    <h2 class="section-title">How It Works</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-number">1</div>
+        <h3 class="step-title">Open the App</h3>
+        <p class="step-desc">Friends nearby appear automatically at the top of your screen.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">2</div>
+        <h3 class="step-title">Send a Request</h3>
+        <p class="step-desc">Long-press on someone to send an IRL request when you're together.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">3</div>
+        <h3 class="step-title">Capture the Moment</h3>
+        <p class="step-desc">Both snap a photo to complete the IRL and share it to your feed.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2 class="cta-title">Your social life shouldn't just exist on a screen.</h2>
+    <p class="cta-subtitle">Download IRL and start living it.</p>
+    <a href="https://apps.apple.com/app/irl" class="app-store-btn">
+      <svg width="20" height="24" viewBox="0 0 20 24" fill="currentColor">
+        <path d="M15.5 1.5c1.1 1.3 1.9 3.1 1.7 4.9-1.6.1-3.5-1-4.6-2.2-1-1.2-1.9-3-1.6-4.8 1.7-.1 3.4 1 4.5 2.1zM17.2 8.4c-1.9-1-3.5-.1-4.5-.1-1.1 0-2.8-1-4.5-1-2.3 0-4.4 1.3-5.6 3.4-2.4 4.1-.6 10.2 1.7 13.5 1.1 1.6 2.5 3.4 4.3 3.3 1.7-.1 2.3-1.1 4.4-1.1 2 0 2.6 1.1 4.4 1 1.8 0 3-1.6 4.1-3.2.9-1.3 1.3-2.6 1.3-2.7-1.8-.7-3.2-3.4-3.2-6 0-2.5 1.5-4.6 3.6-5.3-1.4-2-3.5-2.1-4-2.2z"/>
+      </svg>
+      Download on the App Store
+    </a>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="index.html">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="mailto:buymyhat@buymyhat.com">Contact</a>
+    </div>
+    <p>&copy; 2025 IRL App. All rights reserved.</p>
+  </footer>
+</body>
+</html>
